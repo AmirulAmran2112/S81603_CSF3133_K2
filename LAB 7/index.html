@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaTech Studio | Creative Digital Agency</title>
+  <!-- Font Awesome Icons for Navigation & Profile Card -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- External CSS File -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- =========================================================
+       3. SIDE NAVIGATION (HOVER-EXPANDABLE ICON & LABEL BAR)
+  ========================================================== -->
+  <nav class="side-nav" aria-label="Primary Page Navigation">
+    <a href="#home" class="nav-link active">
+      <i class="fas fa-home"></i>
+      <span>Home</span>
+    </a>
+    <a href="#showcase" class="nav-link">
+      <i class="fas fa-images"></i>
+      <span>Showcase</span>
+    </a>
+    <a href="#profile" class="nav-link">
+      <i class="fas fa-user-tie"></i>
+      <span>Lead</span>
+    </a>
+    <a href="#skills" class="nav-link">
+      <i class="fas fa-tasks"></i>
+      <span>Progress</span>
+    </a>
+    <a href="#faq" class="nav-link">
+      <i class="fas fa-question-circle"></i>
+      <span>FAQ</span>
+    </a>
+    <a href="#portal" class="nav-link">
+      <i class="fas fa-sign-in-alt"></i>
+      <span>Login</span>
+    </a>
+  </nav>
+
+  <!-- Main Content Area -->
+  <main class="main-container">
+
+    <!-- =========================================================
+         1. TRANSPARENT IMAGE TEXT
+    ========================================================== -->
+    <header id="home" class="hero-wrapper">
+      <div class="transparent-image-box">
+        <img 
+          src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=80" 
+          alt="Modern Creative Workspace">
+        <div class="overlay-text">
+          <h1>Designing Tomorrow's Digital Experiences</h1>
+          <p>Web Engineering &bull; UI/UX Strategy &bull; Interactive Brand Systems</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- =========================================================
+         4. AUTOMATIC SLIDESHOW
+    ========================================================== -->
+    <section id="showcase" class="card-section">
+      <h2>Featured Project Showcase</h2>
+      <p class="subtitle">Recent client launches crafted by our design and engineering team.</p>
+
+      <div class="slideshow-container">
+        <div class="slide fade">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80" alt="Analytics Dashboard UI">
+          <div class="caption">01 / 03 — FinPulse Cloud Analytics Platform</div>
+        </div>
+
+        <div class="slide fade">
+          <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=1200&q=80" alt="Mobile App Prototyping">
+          <div class="caption">02 / 03 — EcoTrack Sustainable Living Mobile App</div>
+        </div>
+
+        <div class="slide fade">
+          <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1200&q=80" alt="Collaborative Software Team">
+          <div class="caption">03 / 03 — Horizon AI Enterprise Collaboration Suite</div>
+        </div>
+      </div>
+    </section>
+
+<!-- =========================================================
+         5. PROFILE CARD
+    ========================================================== -->
+    <section id="profile" class="card-section">
+      <h2>Creative Director</h2>
+      <div class="profile-card">
+        <img 
+          src="GAMBAR PASSPORT.jpg" 
+          alt="My Profile Picture" 
+          class="profile-avatar">
+        <h3 class="profile-name">Muhammad Amirul Bin Muhamad Amran</h3>
+        <p class="profile-role">Creative Director &amp; Web Developer</p>
+        <p class="profile-desc">
+          Passionate about building modern, responsive web experiences with HTML, CSS, and JavaScript.
+        </p>
+
+        <div class="social-links">
+          <a href="https://yourportfolio.com" target="_blank" rel="noopener noreferrer" aria-label="Portfolio Website" title="Portfolio Website">
+            <i class="fas fa-globe"></i>
+          </a>
+          <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+            <i class="fab fa-linkedin"></i>
+          </a>
+          <a href="https://www.tiktok.com/@yourusername" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok">
+            <i class="fab fa-tiktok"></i>
+          </a>
+          <a href="https://www.instagram.com/yourusername" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://www.facebook.com/yourusername" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+            <i class="fab fa-facebook"></i>
+          </a>
+        </div>
+
+        <button class="contact-btn" id="connect-btn">Connect With Me</button>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. PROGRESS BAR
+    ========================================================== -->
+    <section id="skills" class="card-section">
+      <h2>Q4 Product Launch Readiness</h2>
+      <p class="subtitle">Track our current sprint completion or test milestone increments below.</p>
+
+      <div class="progress-box">
+        <div class="progress-info">
+          <span>Sprint 4 Deployment Status</span>
+          <span id="progress-percent">60%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progress-fill" style="width: 60%;"></div>
+        </div>
+        <div class="progress-actions">
+          <button id="btn-advance" class="primary-btn">Complete Task (+10%)</button>
+          <button id="btn-reset" class="secondary-btn">Reset Progress</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. COLLAPSIBLE SECTION
+    ========================================================== -->
+    <section id="faq" class="card-section">
+      <h2>Client Frequently Asked Questions</h2>
+      <p class="subtitle">Click a question below to toggle detailed answers.</p>
+
+      <div class="accordion">
+        <button class="collapsible">
+          <span>What is your typical timeline for a custom website?</span>
+          <i class="fas fa-chevron-down arrow"></i>
+        </button>
+        <div class="collapsible-content">
+          <p>A standard responsive marketing website takes 3 to 5 weeks from initial wireframing and visual design to full front-end deployment and QA testing.</p>
+        </div>
+
+        <button class="collapsible">
+          <span>Do you build mobile-first responsive layouts?</span>
+          <i class="fas fa-chevron-down arrow"></i>
+        </button>
+        <div class="collapsible-content">
+          <p>Yes. Every project is engineered with fluid CSS grids, flexible media queries, and cross-browser compatibility across phones, tablets, and desktops.</p>
+        </div>
+
+        <button class="collapsible">
+          <span>How can clients preview work in progress?</span>
+          <i class="fas fa-chevron-down arrow"></i>
+        </button>
+        <div class="collapsible-content">
+          <p>Registered clients can sign in through the Client Portal below to review interactive staging links, leave feedback, and download brand assets.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2. FORM ON IMAGE
+    ========================================================== -->
+    <section id="portal" class="form-image-wrapper">
+      <div class="bg-image-container">
+        <img 
+          src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=80" 
+          alt="Digital Network Background">
+
+        <div class="form-overlay-card">
+          <h2>Client Portal Login</h2>
+          <p class="form-note">Sign in to access project milestones & files</p>
+          <form id="portal-login-form">
+            <label for="user-email">Email</label>
+            <input type="email" id="user-email" name="email" placeholder="client@company.com" required>
+
+            <label for="user-pass">Password</label>
+            <input type="password" id="user-pass" name="password" placeholder="Enter your password" required>
+
+            <button type="submit">Login</button>
+          </form>
+          <p id="login-status" class="login-status"></p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>&copy; 2026 NovaTech Studio &mdash; Lab Exercise 7 Submission</p>
+    </footer>
+
+  </main>
+
+  <!-- External JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
