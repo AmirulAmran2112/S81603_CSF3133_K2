@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KampusFit Club Membership Page</title>
+  <!-- Font Awesome CDN for Coach Social Media Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- Link to External CSS File -->
+  <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+
+  <!-- =========================================================
+       2. SIDE NAVIGATION
+       Fixed vertical navigation bar on the left linking to About, Coach, and Join
+  ========================================================== -->
+  <nav class="side-nav" aria-label="Section Navigation">
+    <div class="nav-brand">KAMPUS<span>FIT</span></div>
+    <a href="#about">About</a>
+    <a href="#coach">Coach</a>
+    <a href="#join">Join</a>
+  </nav>
+
+  <!-- Main Content Wrapper (offset so side navigation never covers content) -->
+  <main class="main-content">
+
+    <!-- =========================================================
+         1. TRANSPARENT IMAGE TEXT
+         Full-width banner image with centered rgba semi-transparent overlay
+    ========================================================== -->
+    <header class="banner">
+      <img 
+        src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1600&q=80" 
+        alt="Students training in the KampusFit gym">
+      <div class="banner-overlay">
+        <h1>KampusFit Student Club</h1>
+        <p>Train Stronger Together &bull; Campus Fitness, Cardio &amp; Functional Athletics</p>
+      </div>
+    </header>
+
+    <!-- =========================================================
+         ABOUT SECTION
+         Introduces the KampusFit student club to prospective members
+    ========================================================== -->
+    <section id="about" class="content-section">
+      <h2>About KampusFit</h2>
+      <p>
+        KampusFit is the official student-led fitness and wellness community on campus. Whether you are a complete beginner or training for university athletics, our weekly strength sessions, group HIIT workouts, and outdoor running clubs help you stay active, energized, and connected.
+      </p>
+    </section>
+
+    <!-- =========================================================
+         3. PROFILE CARD (COACH SECTION)
+         Round image, name, title, description, three social links, and Contact button
+    ========================================================== -->
+    <section id="coach" class="content-section">
+      <h2>Meet Your Head Coach</h2>
+      <div class="profile-card">
+        <img 
+          src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=400&q=80" 
+          alt="Coach Amirul Hakim" 
+          class="coach-avatar">
+        <h3 class="coach-name">Amirul Hakim</h3>
+        <p class="coach-title">Certified Strength &amp; Conditioning Coach</p>
+        <p class="coach-desc">
+          Sports Science graduate with 6 years of collegiate coaching experience, specializing in functional mobility, endurance training, and injury-free beginner conditioning.
+        </p>
+
+        <!-- Three Social Media Links -->
+        <div class="social-links">
+          <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+            <i class="fab fa-tiktok"></i>
+          </a>
+          <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <i class="fab fa-facebook"></i>
+          </a>
+        </div>
+
+        <button type="button" class="contact-btn" id="contact-coach-btn">Contact</button>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4 & 5. FORM ON IMAGE + LIVE COMPLETION PROGRESS BAR (JOIN SECTION)
+         Sign-up form placed over a background image with real-time 25% step progress
+    ========================================================== -->
+    <section id="join" class="join-section">
+      <div class="form-bg-container">
+        <img 
+          src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1600&q=80" 
+          alt="Fitness weights and training floor background">
+
+        <div class="form-overlay">
+          <h2>Join KampusFit</h2>
+
+          <!-- Progress Bar Above Form (Increases by 25% per filled field) -->
+          <div class="progress-wrapper">
+            <div class="progress-header">
+              <span>Form Completion</span>
+              <span id="progress-text">0%</span>
+            </div>
+            <div class="progress-container">
+              <div class="progress-bar" id="progress-bar"></div>
+            </div>
+            <p id="ready-message" class="ready-message"></p>
+          </div>
+
+          <!-- Membership Sign-Up Form -->
+          <form id="membership-form">
+            <label for="full-name">Full Name</label>
+            <input type="text" id="full-name" name="full-name" class="form-field" placeholder="Enter your full name" required>
+
+            <label for="email">E-mail Address</label>
+            <input type="email" id="email" name="email" class="form-field" placeholder="student@university.edu" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" class="form-field" placeholder="e.g., 012-3456789" required>
+
+            <label for="activity">Preferred Activity</label>
+            <select id="activity" name="activity" class="form-field" required>
+              <option value="">-- Select an Activity --</option>
+              <option value="strength">Strength &amp; Weight Training</option>
+              <option value="hiit">Group HIIT &amp; Cardio</option>
+              <option value="running">Campus Running Club</option>
+              <option value="yoga">Mobility &amp; Yoga Recovery</option>
+            </select>
+
+            <button type="submit" class="submit-btn">Sign Up</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Link to External JavaScript File -->
+  <script src="lab7_ExerB.js"></script>
+</body>
+</html>
