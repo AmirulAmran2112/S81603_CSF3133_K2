@@ -1,0 +1,257 @@
+/* =================================
+   THEME VARIABLES
+================================= */
+
+:root {
+
+    --bs-primary: #6D28D9;
+    --bs-primary-rgb: 109, 40, 217;
+
+    --bs-body-font-family: 'Poppins', sans-serif;
+
+    --brand-purple: #6D28D9;
+    --brand-dark: #24104F;
+    --brand-yellow: #FFC928;
+
+}
+
+
+/* =================================
+   GENERAL STYLE
+================================= */
+
+body {
+
+    font-family: 'Poppins', sans-serif;
+
+    color: #333;
+
+    line-height: 1.6;
+
+}
+
+h1, h2, h3, h4, h5 {
+
+    font-family: 'Roboto', sans-serif;
+
+    font-weight: 700;
+
+}
+
+section {
+
+    scroll-margin-top: 70px;
+
+}
+
+
+/* =================================
+   NAVBAR
+================================= */
+
+.navbar {
+
+    background-color: var(--brand-purple);
+
+}
+
+.navbar-brand {
+
+    font-size: 1.4rem;
+
+    text-align: center;
+
+    font-weight: bold;
+
+}
+
+.nav-link {
+
+    color: white;
+
+}
+
+.nav-link.active {
+
+    color: var(--brand-yellow) !important;
+
+    border-bottom: 2px solid var(--brand-yellow);
+
+}
+
+.nav-link:hover {
+
+    color: var(--brand-yellow);
+
+}
+
+
+/* =================================
+   HERO SECTION
+================================= */
+
+.hero-section {
+
+    background:
+    linear-gradient(
+        90deg,
+        rgba(36,16,79,.95),
+        rgba(109,40,217,.8)
+    );
+
+    background-size: cover;
+
+    background-position: center;
+
+    color: white;
+
+    padding: 80px 0;
+
+}
+
+.hero-section h1 {
+
+    font-size: 2.5rem;
+
+}
+
+.hero-section p {
+
+    margin: 20px 0;
+
+}
+
+
+/* =================================
+   BUTTONS
+================================= */
+
+.btn-primary {
+
+    background-color: var(--brand-purple);
+
+    border-color: var(--brand-purple);
+
+}
+
+.btn-primary:hover {
+
+    background-color: var(--brand-dark);
+
+    border-color: var(--brand-dark);
+
+}
+
+.btn-warning {
+
+    background-color: var(--brand-yellow);
+
+    border-color: var(--brand-yellow);
+
+}
+
+
+/* =================================
+   PRODUCT CARDS
+================================= */
+
+.card {
+
+    margin-bottom: 20px;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    transition: transform .3s, box-shadow .3s;
+
+}
+
+.card:hover {
+
+    transform: translateY(-6px);
+
+    box-shadow: 0 6px 14px rgba(0,0,0,.15);
+
+}
+
+.card-img-top {
+
+    height: 180px;
+
+    object-fit: cover;
+
+}
+
+.price {
+
+    color: var(--brand-purple);
+
+    font-weight: bold;
+
+}
+
+
+/* =================================
+   CONTACT SECTION
+================================= */
+
+.contact-section {
+
+    background-color: #F5F1FF;
+
+}
+
+.form-control {
+
+    border-radius: 6px;
+
+}
+
+.form-control:focus {
+
+    border-color: var(--brand-purple);
+
+    box-shadow: 0 0 0 .2rem rgba(109,40,217,.2);
+
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+
+    background-color: var(--brand-dark);
+
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+
+    .hero-section {
+
+        text-align: center;
+
+        padding: 50px 0;
+
+    }
+
+    .hero-section h1 {
+
+        font-size: 2rem;
+
+    }
+
+}
