@@ -1,0 +1,179 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap');
+
+
+/* THEME VARIABLES */
+:root {
+    --bs-primary: #0E7490;
+    --bs-primary-rgb: 14, 116, 144;
+
+    --bs-body-font-family: 'Poppins', sans-serif;
+
+    --bs-body-color: #22333B;
+
+    --brand: #0E7490;
+    --brand-dark: #0B3C49;
+    --brand-sand: #FDF6E7;
+    --brand-accent: #F2B544;
+}
+
+
+/* GENERAL STYLE */
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--bs-body-color);
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: 'Playfair Display', serif;
+}
+
+section {
+    scroll-margin-top: 70px;
+}
+
+
+/* NAVBAR */
+.navbar {
+    background-color: var(--brand-dark);
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.nav-link {
+    color: white;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--brand-accent);
+}
+
+
+/* HERO */
+.hero-slide {
+    height: 450px;
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+
+    text-shadow: 2px 2px 5px black;
+}
+
+.slide1 {
+    background-image:
+    linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.5)),
+    url("https://placehold.co/1600x700/0E7490/FFFFFF?text=South+China+Sea");
+}
+
+.slide2 {
+    background-image:
+    linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.5)),
+    url("https://placehold.co/1600x700/087E8B/FFFFFF?text=Beautiful+Beach");
+}
+
+.slide3 {
+    background-image:
+    linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.5)),
+    url("https://placehold.co/1600x700/0B3C49/FFFFFF?text=Dream+Holiday");
+}
+
+.hero-content {
+    padding: 20px;
+}
+
+
+/* BRAND BUTTON */
+.btn-brand {
+    background-color: var(--brand-accent);
+    color: #22333B;
+    border: none;
+    padding: 10px 20px;
+    font-weight: 600;
+}
+
+.btn-brand:hover {
+    background-color: #dda32e;
+    color: #000;
+}
+
+
+/* SECTION */
+.underline {
+    width: 50px;
+    height: 3px;
+    background-color: var(--brand-accent);
+    margin-bottom: 20px;
+}
+
+.sand-bg {
+    background-color: var(--brand-sand);
+}
+
+
+/* CARDS */
+.card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-img-top {
+    height: 180px;
+    object-fit: cover;
+}
+
+.card-footer {
+    background: white;
+}
+
+
+/* FORM */
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--brand);
+    box-shadow: 0 0 0 0.2rem rgba(14,116,144,.2);
+}
+
+
+/* FOOTER */
+footer {
+    background-color: var(--brand-dark);
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: var(--brand-accent);
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    .hero-slide {
+        height: 350px;
+    }
+
+    .hero-slide h1 {
+        font-size: 2rem;
+    }
+
+}
